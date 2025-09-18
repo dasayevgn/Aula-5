@@ -33,6 +33,16 @@ if ($_SERVER["REQUEST_METHOD"] == "POST"){
 
     if (file_put_contents($arquivo_json, $novo_conteudo_json)) {
         echo "Usuário cadastrado com sucesso!<br>";
+
+        $conteudo_json = file_get_contents($arquivo_json);
+        $usuarios = json_decode($conteudo_json, true);
+
+        foreach($usuarios as $usuario){
+        echo $usuario['id']."<br>";
+        echo $usuario['nome']."<br>";
+        echo $usuario['email']."<br>";
+        echo "--------------------- <br>";
+    }
     } else {
         echo "Erro ao salva o usuário.";
     
@@ -40,15 +50,5 @@ if ($_SERVER["REQUEST_METHOD"] == "POST"){
 
 } else {
     "Método de requisição inválida";
-}
-
-$conteudo_json = file_get_contents($arquivo_json);
-$usuarios = json_decode($conteudo_json, true);
-
-foreach($usuarios as $usuario){
-    echo $usuario['id']."<br>";
-    echo $usuario['nome']."<br>";
-    echo $usuario['email']."<br>";
-    echo "--------------------- <br>";
 }
 ?>
