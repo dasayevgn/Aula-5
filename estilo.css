@@ -1,0 +1,38 @@
+/*Tag*/
+header {
+    background-color: rgb(64, 182, 236);
+    color: beige;
+    text-align: center;
+    height: 150px;
+}
+
+body {
+    background-image: url('https://img.freepik.com/vetores-gratis/fundo-de-wireframe-geometrico-abstrato_52683-59421.jpg?t=st=1746048520~exp=1746052120~hmac=a5f3434b3df2a963ab1d6850d9ebaf54536eecc8f3a5d3b46d1d25a8257063b5&w=996');
+    background-size: cover;
+    background-position: center;
+}
+    /*Classe*/
+.ajuste {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.espaco {
+    padding-top: 20px;
+}
+
+.texo_azul {
+    color: rgb(17, 8, 143);
+}
+
+.float-img {
+    float: left;
+    width: 100px;
+}
+
+/*ID*/
+#topo {
+    font-size: 100%;
+}
